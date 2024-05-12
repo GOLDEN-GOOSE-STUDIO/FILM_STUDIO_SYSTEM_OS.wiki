@@ -1,1 +1,35 @@
-.,m;lj
+# NOTE
+``
+
+
+
+
+
+
+
+# BLOCK
+
+
+
+
+
+
+
+# PROFILE
+
+
+
+
+
+
+
+# TASK
+
+
+
+
+
+
+
+
+# PROFLE COMPANY 
